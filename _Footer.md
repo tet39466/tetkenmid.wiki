@@ -1,4 +1,4 @@
-**_`hello`_**
+[**_`hello`_**](https://github.com/tet39466/tetkenmid/wiki/hello)
 
 
 
