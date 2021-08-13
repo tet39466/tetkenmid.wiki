@@ -1,0 +1,1 @@
+[hello](https://github.com/tet39466/tetkenmid/wiki/hello)
