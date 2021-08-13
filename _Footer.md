@@ -166,4 +166,4 @@ got up
 
 
 
-[Home to Back](https://github.com/tet39466/tetkenmid/wiki/)
+[Back to Home](https://github.com/tet39466/tetkenmid/wiki/)
